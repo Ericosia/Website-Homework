@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <svg id="LogoSvg" width="100" height="45" viewBox="0 0 100 45" fill="none" xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+            <rect width="100" height="45" fill="url(#pattern0_1_91)" />
+            <defs>
+                <pattern id="pattern0_1_91" patternContentUnits="objectBoundingBox" width="1" height="1">
+                    <use xlink:href="#image0_1_91" transform="scale(0.01 0.0222222)" />
+                </pattern>
+                <image id="image0_1_91" width="100" height="45" preserveAspectRatio="none"
+                    xlink:href="data:image/png;base64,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" />
+            </defs>
+        </svg>
+
+        <ul id="Nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div id="IconDiv">
+            <!-- Search icon -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_1_107)">
+                    <path
+                        d="M18.031 16.617L22.314 20.899L20.899 22.314L16.617 18.031C15.0237 19.3082 13.042 20.0029 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20.0029 13.042 19.3082 15.0237 18.031 16.617ZM16.025 15.875C17.2941 14.5699 18.0029 12.8204 18 11C18 7.132 14.867 4 11 4C7.132 4 4 7.132 4 11C4 14.867 7.132 18 11 18C12.8204 18.0029 14.5699 17.2941 15.875 16.025L16.025 15.875Z"
+                        fill="white" />
+                </g>
+                <defs>
+                    <clipPath id="clip0_1_107">
+                        <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                </defs>
+            </svg>
+            <!-- Shopping cart icon -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_1_104)">
+                    <path
+                        d="M4 16V4H2V2H5C5.26522 2 5.51957 2.10536 5.70711 2.29289C5.89464 2.48043 6 2.73478 6 3V15H18.438L20.438 7H8V5H21.72C21.872 5 22.022 5.03466 22.1586 5.10134C22.2952 5.16801 22.4148 5.26495 22.5083 5.38479C22.6019 5.50462 22.6668 5.6442 22.6983 5.79291C22.7298 5.94162 22.7269 6.09555 22.69 6.243L20.19 16.243C20.1358 16.4592 20.011 16.6512 19.8352 16.7883C19.6595 16.9255 19.4429 17 19.22 17H5C4.73478 17 4.48043 16.8946 4.29289 16.7071C4.10536 16.5196 4 16.2652 4 16ZM6 23C5.46957 23 4.96086 22.7893 4.58579 22.4142C4.21071 22.0391 4 21.5304 4 21C4 20.4696 4.21071 19.9609 4.58579 19.5858C4.96086 19.2107 5.46957 19 6 19C6.53043 19 7.03914 19.2107 7.41421 19.5858C7.78929 19.9609 8 20.4696 8 21C8 21.5304 7.78929 22.0391 7.41421 22.4142C7.03914 22.7893 6.53043 23 6 23ZM18 23C17.4696 23 16.9609 22.7893 16.5858 22.4142C16.2107 22.0391 16 21.5304 16 21C16 20.4696 16.2107 19.9609 16.5858 19.5858C16.9609 19.2107 17.4696 19 18 19C18.5304 19 19.0391 19.2107 19.4142 19.5858C19.7893 19.9609 20 20.4696 20 21C20 21.5304 19.7893 22.0391 19.4142 22.4142C19.0391 22.7893 18.5304 23 18 23Z"
+                        fill="white" />
+                </g>
+                <defs>
+                    <clipPath id="clip0_1_104">
+                        <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                </defs>
+            </svg>
+
+        </div>
+    </header>
+
+    <main>
+        <div id="ContentDiv">
+            <h1>boAt Rockerz</h1>
+            <p>BLUETOOTH HEADPHONES</p>
+            <p id="Price">$199</p>
+            <div id="ButtonsDiv">
+                <button id="CartButton">Add to cart</button>
+                <button id="DetailsButton">More Details</button>
+            </div>
+        </div>
+        <div id="ImgDiv">
+            <img src="d825572bc02783687f869653cb00ee0319935f91.png">
+        </div>
+    </main>
+
+</body>
+
+</html>
